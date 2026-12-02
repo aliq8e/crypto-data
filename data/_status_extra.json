@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-02T08:54:32+00:00",
+ "updated_utc": "2026-12-02T13:38:34+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -172,9 +172,9 @@
    "error": null
   },
   "stablecoins_total": {
-   "rows": 3291,
-   "last": "2026-12-02",
-   "error": null
+   "rows": 0,
+   "last": null,
+   "error": "The read operation timed out"
   }
  }
 }
