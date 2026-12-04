@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T00:08:03+00:00",
+ "updated_utc": "2026-12-04T07:50:19+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -97,13 +97,13 @@
    "error": null
   },
   "yahoo_WTI": {
-   "rows": 2529,
-   "last": "2026-12-02",
+   "rows": 2530,
+   "last": "2026-12-03",
    "error": null
   },
   "yahoo_GOLD": {
-   "rows": 2529,
-   "last": "2026-12-02",
+   "rows": 2530,
+   "last": "2026-12-03",
    "error": null
   },
   "yahoo_SP500": {
@@ -172,8 +172,8 @@
    "error": null
   },
   "stablecoins_total": {
-   "rows": 3292,
-   "last": "2026-12-03",
+   "rows": 3293,
+   "last": "2026-12-04",
    "error": null
   }
  }
