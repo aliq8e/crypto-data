@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-04T23:19:15+00:00",
+ "updated_utc": "2026-12-05T07:38:59+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -167,13 +167,13 @@
    "error": "api: HTTP Error 451: "
   },
   "fear_greed": {
-   "rows": 3225,
-   "last": "2026-12-04",
+   "rows": 3226,
+   "last": "2026-12-05",
    "error": null
   },
   "stablecoins_total": {
-   "rows": 3293,
-   "last": "2026-12-04",
+   "rows": 3294,
+   "last": "2026-12-05",
    "error": null
   }
  }
