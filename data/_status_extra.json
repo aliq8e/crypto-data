@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-09T08:19:05+00:00",
+ "updated_utc": "2026-12-09T13:08:19+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -77,19 +77,19 @@
    "error": "[Errno 2] No such file or directory: 'data/macro/fred_DEXUSEU.csv'"
   },
   "yahoo_DXY": {
-   "rows": 2534,
-   "last": "2026-12-08",
-   "error": null
+   "rows": 0,
+   "last": null,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "yahoo_VIX": {
-   "rows": 2531,
-   "last": "2026-12-08",
-   "error": null
+   "rows": 0,
+   "last": null,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "yahoo_US10Y": {
-   "rows": 2528,
-   "last": "2026-12-08",
-   "error": null
+   "rows": 0,
+   "last": null,
+   "error": "<urlopen error [Errno 101] Network is unreachable>"
   },
   "yahoo_BRENT": {
    "rows": 2535,
