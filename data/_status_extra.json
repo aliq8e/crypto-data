@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T01:35:14+00:00",
+ "updated_utc": "2026-12-18T12:59:45+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -77,8 +77,8 @@
    "error": "[Errno 2] No such file or directory: 'data/macro/fred_DEXUSEU.csv'"
   },
   "yahoo_DXY": {
-   "rows": 2541,
-   "last": "2026-12-16",
+   "rows": 2542,
+   "last": "2026-12-17",
    "error": null
   },
   "yahoo_VIX": {
@@ -92,18 +92,18 @@
    "error": null
   },
   "yahoo_BRENT": {
-   "rows": 2542,
-   "last": "2026-12-16",
+   "rows": 2543,
+   "last": "2026-12-17",
    "error": null
   },
   "yahoo_WTI": {
-   "rows": 2541,
-   "last": "2026-12-16",
+   "rows": 2542,
+   "last": "2026-12-17",
    "error": null
   },
   "yahoo_GOLD": {
-   "rows": 2541,
-   "last": "2026-12-16",
+   "rows": 2542,
+   "last": "2026-12-17",
    "error": null
   },
   "yahoo_SP500": {
@@ -167,8 +167,8 @@
    "error": "api: HTTP Error 451: "
   },
   "fear_greed": {
-   "rows": 3238,
-   "last": "2026-12-17",
+   "rows": 3239,
+   "last": "2026-12-18",
    "error": null
   },
   "stablecoins_total": {
