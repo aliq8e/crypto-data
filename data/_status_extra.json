@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T12:21:22+00:00",
+ "updated_utc": "2026-12-18T01:35:14+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -82,13 +82,13 @@
    "error": null
   },
   "yahoo_VIX": {
-   "rows": 2537,
-   "last": "2026-12-16",
+   "rows": 2538,
+   "last": "2026-12-17",
    "error": null
   },
   "yahoo_US10Y": {
-   "rows": 2534,
-   "last": "2026-12-16",
+   "rows": 2535,
+   "last": "2026-12-17",
    "error": null
   },
   "yahoo_BRENT": {
@@ -107,13 +107,13 @@
    "error": null
   },
   "yahoo_SP500": {
-   "rows": 2533,
-   "last": "2026-12-16",
+   "rows": 2534,
+   "last": "2026-12-17",
    "error": null
   },
   "yahoo_NASDAQ": {
-   "rows": 2533,
-   "last": "2026-12-16",
+   "rows": 2534,
+   "last": "2026-12-17",
    "error": null
   },
   "funding_BTC": {
@@ -172,8 +172,8 @@
    "error": null
   },
   "stablecoins_total": {
-   "rows": 3306,
-   "last": "2026-12-17",
+   "rows": 3307,
+   "last": "2026-12-18",
    "error": null
   }
  }
