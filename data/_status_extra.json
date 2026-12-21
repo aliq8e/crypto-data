@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T01:23:42+00:00",
+ "updated_utc": "2026-12-21T15:45:55+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -119,52 +119,52 @@
   "funding_BTC": {
    "rows": 7639,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_ETH": {
    "rows": 7639,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_SOL": {
    "rows": 6944,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_BNB": {
    "rows": 7518,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_LINK": {
    "rows": 7590,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_AVAX": {
    "rows": 6842,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_LTC": {
    "rows": 7614,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_BCH": {
    "rows": 7639,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_UNI": {
    "rows": 6858,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "funding_NEAR": {
    "rows": 6776,
    "last": "2026-12-21 00:00",
-   "error": null
+   "error": "api: HTTP Error 451: "
   },
   "fear_greed": {
    "rows": 3242,
