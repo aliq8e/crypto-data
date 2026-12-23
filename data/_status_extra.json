@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T18:19:31+00:00",
+ "updated_utc": "2026-12-23T02:39:34+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -82,38 +82,38 @@
    "error": null
   },
   "yahoo_VIX": {
-   "rows": 2540,
-   "last": "2026-12-21",
+   "rows": 2541,
+   "last": "2026-12-22",
    "error": null
   },
   "yahoo_US10Y": {
-   "rows": 2537,
-   "last": "2026-12-21",
+   "rows": 2538,
+   "last": "2026-12-22",
    "error": null
   },
   "yahoo_BRENT": {
-   "rows": 2545,
-   "last": "2026-12-21",
+   "rows": 2546,
+   "last": "2026-12-22",
    "error": null
   },
   "yahoo_WTI": {
-   "rows": 2544,
-   "last": "2026-12-21",
+   "rows": 2545,
+   "last": "2026-12-22",
    "error": null
   },
   "yahoo_GOLD": {
-   "rows": 2544,
-   "last": "2026-12-21",
+   "rows": 2545,
+   "last": "2026-12-22",
    "error": null
   },
   "yahoo_SP500": {
-   "rows": 2536,
-   "last": "2026-12-21",
+   "rows": 2537,
+   "last": "2026-12-22",
    "error": null
   },
   "yahoo_NASDAQ": {
-   "rows": 2536,
-   "last": "2026-12-21",
+   "rows": 2537,
+   "last": "2026-12-22",
    "error": null
   },
   "funding_BTC": {
@@ -167,13 +167,13 @@
    "error": "api: HTTP Error 451: "
   },
   "fear_greed": {
-   "rows": 3243,
-   "last": "2026-12-22",
+   "rows": 3244,
+   "last": "2026-12-23",
    "error": null
   },
   "stablecoins_total": {
-   "rows": 3311,
-   "last": "2026-12-22",
+   "rows": 3312,
+   "last": "2026-12-23",
    "error": null
   }
  }
