@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-28T21:42:39+00:00",
+ "updated_utc": "2026-12-29T04:17:09+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -77,43 +77,43 @@
    "error": "[Errno 2] No such file or directory: 'data/macro/fred_DEXUSEU.csv'"
   },
   "yahoo_DXY": {
-   "rows": 2547,
-   "last": "2026-12-24",
+   "rows": 2548,
+   "last": "2026-12-28",
    "error": null
   },
   "yahoo_VIX": {
-   "rows": 2543,
-   "last": "2026-12-24",
+   "rows": 2544,
+   "last": "2026-12-28",
    "error": null
   },
   "yahoo_US10Y": {
-   "rows": 2540,
-   "last": "2026-12-24",
+   "rows": 2541,
+   "last": "2026-12-28",
    "error": null
   },
   "yahoo_BRENT": {
-   "rows": 2548,
-   "last": "2026-12-24",
+   "rows": 2549,
+   "last": "2026-12-28",
    "error": null
   },
   "yahoo_WTI": {
-   "rows": 2547,
-   "last": "2026-12-24",
+   "rows": 2548,
+   "last": "2026-12-28",
    "error": null
   },
   "yahoo_GOLD": {
-   "rows": 2547,
-   "last": "2026-12-24",
+   "rows": 2548,
+   "last": "2026-12-28",
    "error": null
   },
   "yahoo_SP500": {
-   "rows": 2539,
-   "last": "2026-12-24",
+   "rows": 2540,
+   "last": "2026-12-28",
    "error": null
   },
   "yahoo_NASDAQ": {
-   "rows": 2539,
-   "last": "2026-12-24",
+   "rows": 2540,
+   "last": "2026-12-28",
    "error": null
   },
   "funding_BTC": {
@@ -167,13 +167,13 @@
    "error": "api: HTTP Error 451: "
   },
   "fear_greed": {
-   "rows": 3249,
-   "last": "2026-12-28",
+   "rows": 3250,
+   "last": "2026-12-29",
    "error": null
   },
   "stablecoins_total": {
-   "rows": 3317,
-   "last": "2026-12-28",
+   "rows": 3318,
+   "last": "2026-12-29",
    "error": null
   }
  }
