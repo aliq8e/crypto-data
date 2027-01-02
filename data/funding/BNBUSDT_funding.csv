@@ -7549,3 +7549,7 @@ time_utc,rate,interval_h,source
 2026-12-31 00:00,0.0,8,binance_archive
 2026-12-31 08:00,0.000148,8,binance_archive
 2026-12-31 16:00,0.000179,8,binance_archive
+2027-01-01 00:00,1.8e-05,,binance_api
+2027-01-01 08:00,0.000111,,binance_api
+2027-01-01 16:00,2.9e-05,,binance_api
+2027-01-02 00:00,0.0,,binance_api

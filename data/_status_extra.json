@@ -1,5 +1,5 @@
 {
- "updated_utc": "2027-01-01T19:04:47+00:00",
+ "updated_utc": "2027-01-02T02:46:30+00:00",
  "items": {
   "fred_DGS10": {
    "rows": 0,
@@ -117,63 +117,63 @@
    "error": null
   },
   "funding_BTC": {
-   "rows": 7671,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 7675,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_ETH": {
-   "rows": 7671,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 7675,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_SOL": {
-   "rows": 6976,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 6980,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_BNB": {
-   "rows": 7550,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 7554,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_LINK": {
-   "rows": 7622,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 7626,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_AVAX": {
-   "rows": 6874,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 6878,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_LTC": {
-   "rows": 7646,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 7650,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_BCH": {
-   "rows": 7671,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 7675,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_UNI": {
-   "rows": 6890,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 6894,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "funding_NEAR": {
-   "rows": 6808,
-   "last": "2026-12-31 16:00",
-   "error": "api: HTTP Error 451: "
+   "rows": 6812,
+   "last": "2027-01-02 00:00",
+   "error": null
   },
   "fear_greed": {
-   "rows": 3253,
-   "last": "2027-01-01",
+   "rows": 3254,
+   "last": "2027-01-02",
    "error": null
   },
   "stablecoins_total": {
-   "rows": 3321,
-   "last": "2027-01-01",
+   "rows": 3322,
+   "last": "2027-01-02",
    "error": null
   }
  }
